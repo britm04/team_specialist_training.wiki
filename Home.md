@@ -15,5 +15,5 @@ Welcome to the team_specialist_training wiki!
 ### FAQ's - Important Logins
 * [[OMG Logins]]
 * [[Playground Links]]
-* Terms and Conditions
-* Privacy Policy
+* [[Terms and Conditions]]
+* [[Privacy Policy]]
