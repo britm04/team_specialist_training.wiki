@@ -5,11 +5,10 @@ Welcome to the team_specialist_training wiki!
 * Marketplace Workflow
 * Fulfillment Process
 * Leagues
-#How to:
-** Create a new user
-** Transfer Calls
-** Create a new account
+## How to:
+* Create a new user
+* Transfer Calls
+* Create a new account
 ### FAQ's - Important Logins
-*
-** Terms and Conditions
-** Privacy Policy
+* Terms and Conditions
+* Privacy Policy
