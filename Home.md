@@ -1,7 +1,7 @@
 Welcome to the team_specialist_training wiki!
 # What is Marketplace? 
-* Kent's explanation
-* Marketplace Workflow
+* [[Kent's explanation]]
+* [[Marketplace Workflow]]
 * Fulfillment Process
 * League Best Practices
 * Sales Team - Demo Script
